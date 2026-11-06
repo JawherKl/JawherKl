@@ -94,10 +94,6 @@
  - Experimenting with **LLMs** for AI-driven applications.
  - Implementing **ML and AI-based solutions** using Python and cloud services.
 
- <!--
- #### **🎨 Frontend Development (5%):**
- - **Angular** – Creating dynamic and interactive web applications.    
- -->
  💡 **Explore my repositories** to see projects leveraging these technologies!  
 
 </details>

@@ -32,3 +32,6 @@ jobs:
             curl -X DELETE -H "Authorization: token $GITHUB_TOKEN" \
             "https://api.github.com/repos/${{ github.repository }}/actions/runs/$id"
           done
+      
+      - name: GitHub Profile Trophy - Games Edition
+        uses: harshitt13/github-profile-trophy-games-edition@v1.0.0

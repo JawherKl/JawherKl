@@ -104,6 +104,10 @@
   <a href="https://gitroll.io/profile/urVgrjgrQZHPFF2Sfcm60CZlx3xv2" target="_blank">
     <img align="center" src="https://gitroll.io/api/badges/profiles/v1/urVgrjgrQZHPFF2Sfcm60CZlx3xv2?theme=darkEmerald" height="310" alt="GitRoll Profile Badge"/>
   </a>
+  <br><br>
+  <a href="https://git-wrapped.com/profiles/JawherKl" target="_blank">
+    <img align="center" src="https://git-wrapped.com/api/github/wrapped-card?username=JawherKl&theme=0" height="380" alt="GitRoll Profile Badge"/>
+  </a>
 </p>
 
 ***

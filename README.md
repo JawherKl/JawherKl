@@ -242,7 +242,7 @@
   </details>
   
   <details>
-  <summary><b>🩵 Go</b> — Microservices · System Design · DevOps</summary>
+  <summary><b>🟦 Go</b> — Microservices · System Design · DevOps</summary>
   
   ```mermaid
     graph TD

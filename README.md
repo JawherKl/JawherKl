@@ -78,7 +78,7 @@
  </details>
 
 <details close>
- <summary><h2>🚀 Technologies & Projects</h2></summary>
+ <summary><h2>🚀 Technologies </h2></summary>
  I specialise in building scalable applications, backend services, and DevOps solutions using various modern technologies.
  
  #### **💻 Backend Development (60%):**  
@@ -95,6 +95,103 @@
  - Implementing **ML and AI-based solutions** using Python and cloud services.
 
  💡 **Explore my repositories** to see projects leveraging these technologies!  
+
+</details>
+
+<details>
+<summary><h2>🧭 Repository map</h2></summary>
+
+```mermaid
+mindmap
+  root((JawherKl))
+    JavaScript
+      API & Backend
+        node-api-postgres
+        graphql-nodejs-ecom
+        grpc-order-process
+        ai-models-integration
+        todo-list-api
+        user-caching-app
+      System Design
+        whatsapp-system-design
+        chat-app
+        redundant-web-servers
+        high-write-traffic
+        node-multithreading
+        api-design
+      Web & Frontend
+        portfolio
+        weather-app
+        simple-quiz-app
+        graphql-client
+        travel-list
+        quiz-react-app
+        async-await-js
+      LLM
+        ai-faq-bot
+      Learning
+        Achievements-Github
+    TypeScript
+      Backend
+        nestjs-stack
+        dev-hive
+        netsjs-csv-check
+      Angular
+        angular-guide
+        angular-piechart-customize
+        angular-ng-select-customize
+        angular-init-skeleton
+      Learning
+        typescript-advanced-features
+        leetcode-hub
+    Go
+      API & Microservices
+        go-crud-movie-api
+        llm-api-gateway
+        go-crud-graphql
+        kafka-go-microservices
+        go-user-caching
+        auth-golang
+        api-gRPC
+        go-url-shortener
+        short-basic-url
+      System Design
+        system-design-study
+        go-language-study
+      DevOps
+        k8s-demo
+        sentinel-ai
+    PHP
+      API & Backend
+        mail-server-checker
+        domain-automation-api
+        push-notification-project
+        greenarrow-api-study
+        design-patterns
+    Python
+      AI DevOps
+        AegisOps
+      API
+        dmarc-api
+    Jupyter
+      LLM Study
+        llm-foundations
+        deep-dive-into-llm
+        rag-explained
+    Java
+      Coding Games
+        coding-game-solvers
+    Shell
+      DevOps
+        devops-guide
+    Reference
+      clean-architecture
+      database-fundamentals
+      C4-Diagram
+      REST-GraphQL-gRPC
+      Caching
+      Load-Balancing
+```
 
 </details>
 

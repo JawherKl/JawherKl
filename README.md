@@ -108,7 +108,7 @@
         ROOT(["🧠 JawherKl<br/>Public Repos"]):::root
         ROOT --> JS["🟨 JavaScript"]:::js
         ROOT --> TS["🟦 TypeScript"]:::ts
-        ROOT --> GO["➡️ Go"]:::go
+        ROOT --> GO["🟦 Go"]:::go
         ROOT --> PHP["🟪 PHP"]:::php
         ROOT --> PY["🐍 Python"]:::py
         ROOT --> JUP["🟠 Jupyter"]:::jup

@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '**/*.md'
+      - '.github/workflows/render-mermaid.yml'
   workflow_dispatch:
 
 jobs:
@@ -32,11 +33,20 @@ jobs:
       - name: 'Verify CLI version'
         run: npx mmdc --version
 
-      - name: 'Configure Puppeteer for GitHub Actions'
+      - name: 'Configure Mermaid and Puppeteer'
         run: |
           cat > puppeteer-config.json <<'EOF'
           {
             "args": ["--no-sandbox", "--disable-setuid-sandbox"]
+          }
+          EOF
+          cat > mermaid-config.json <<'EOF'
+          {
+            "theme": "dark",
+            "themeVariables": {
+              "background": "#0d1117",
+              "lineColor": "#ffffff"
+            }
           }
           EOF
 
@@ -44,6 +54,8 @@ jobs:
         run: |
           mkdir -p diagrams
           npx mmdc -i README.md -o diagrams/README.svg \
+            --configFile mermaid-config.json \
+            --backgroundColor '#0d1117' \
             -p puppeteer-config.json \
             --iconPacks \
             @iconify-json/logos \

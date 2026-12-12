@@ -104,38 +104,38 @@
   > Click a language below to browse it on GitHub, or expand the block to open any individual repo.
   
   ```mermaid
-  graph TD
-      ROOT(["🧠 JawherKl<br/>Public Repos"]):::root
-      ROOT --> JS["🟨 JavaScript"]:::js
-      ROOT --> TS["🟦 TypeScript"]:::ts
-      ROOT --> GO["➡️ Go"]:::go
-      ROOT --> PHP["🟪 PHP"]:::php
-      ROOT --> PY["🐍 Python"]:::py
-      ROOT --> JUP["🟠 Jupyter"]:::jup
-      ROOT --> JAVA["☕ Java"]:::java
-      ROOT --> SH["🐚 Shell"]:::sh
-      ROOT --> REF["📚 Reference"]:::ref
-  
-      click JS "https://github.com/JawherKl?tab=repositories&type=source&language=javascript" "Browse JavaScript repos"
-      click TS "https://github.com/JawherKl?tab=repositories&type=source&language=typescript" "Browse TypeScript repos"
-      click GO "https://github.com/JawherKl?tab=repositories&type=source&language=go" "Browse Go repos"
-      click PHP "https://github.com/JawherKl?tab=repositories&type=source&language=php" "Browse PHP repos"
-      click PY "https://github.com/JawherKl?tab=repositories&type=source&language=python" "Browse Python repos"
-      click JUP "https://github.com/JawherKl?tab=repositories&type=source&language=jupyter+notebook" "Browse Notebook repos"
-      click JAVA "https://github.com/JawherKl?tab=repositories&type=source&language=java" "Browse Java repos"
-      click SH "https://github.com/JawherKl?tab=repositories&type=source&language=shell" "Browse Shell repos"
-      click REF "https://github.com/JawherKl?tab=repositories" "Browse all repos"
-  
-      classDef root fill:#24292e,color:#fff,stroke:#fff,stroke-width:3px
-      classDef js   fill:#f7df1e,color:#000,stroke:#000
-      classDef ts   fill:#3178c6,color:#fff,stroke:#000
-      classDef go   fill:#00add8,color:#fff,stroke:#000
-      classDef php  fill:#777bb3,color:#fff,stroke:#000
-      classDef py   fill:#3776ab,color:#fff,stroke:#000
-      classDef jup  fill:#f37626,color:#fff,stroke:#000
-      classDef java fill:#b07219,color:#fff,stroke:#000
-      classDef sh   fill:#89e051,color:#000,stroke:#000
-      classDef ref  fill:#6e7781,color:#fff,stroke:#000
+    graph TD
+        ROOT(["🧠 JawherKl<br/>Public Repos"]):::root
+        ROOT --> JS["🟨 JavaScript"]:::js
+        ROOT --> TS["🟦 TypeScript"]:::ts
+        ROOT --> GO["➡️ Go"]:::go
+        ROOT --> PHP["🟪 PHP"]:::php
+        ROOT --> PY["🐍 Python"]:::py
+        ROOT --> JUP["🟠 Jupyter"]:::jup
+        ROOT --> JAVA["☕ Java"]:::java
+        ROOT --> SH["🐚 Shell"]:::sh
+        ROOT --> REF["📚 Reference"]:::ref
+    
+        click JS "https://github.com/JawherKl?tab=repositories&type=source&language=javascript" "Browse JavaScript repos"
+        click TS "https://github.com/JawherKl?tab=repositories&type=source&language=typescript" "Browse TypeScript repos"
+        click GO "https://github.com/JawherKl?tab=repositories&type=source&language=go" "Browse Go repos"
+        click PHP "https://github.com/JawherKl?tab=repositories&type=source&language=php" "Browse PHP repos"
+        click PY "https://github.com/JawherKl?tab=repositories&type=source&language=python" "Browse Python repos"
+        click JUP "https://github.com/JawherKl?tab=repositories&type=source&language=jupyter+notebook" "Browse Notebook repos"
+        click JAVA "https://github.com/JawherKl?tab=repositories&type=source&language=java" "Browse Java repos"
+        click SH "https://github.com/JawherKl?tab=repositories&type=source&language=shell" "Browse Shell repos"
+        click REF "https://github.com/JawherKl?tab=repositories" "Browse all repos"
+    
+        classDef root fill:#24292e,color:#fff,stroke:#fff,stroke-width:3px
+        classDef js   fill:#f7df1e,color:#000,stroke:#000
+        classDef ts   fill:#3178c6,color:#fff,stroke:#000
+        classDef go   fill:#00add8,color:#fff,stroke:#000
+        classDef php  fill:#777bb3,color:#fff,stroke:#000
+        classDef py   fill:#3776ab,color:#fff,stroke:#000
+        classDef jup  fill:#f37626,color:#fff,stroke:#000
+        classDef java fill:#b07219,color:#fff,stroke:#000
+        classDef sh   fill:#89e051,color:#000,stroke:#000
+        classDef ref  fill:#6e7781,color:#fff,stroke:#000
   ```
   
   <details>

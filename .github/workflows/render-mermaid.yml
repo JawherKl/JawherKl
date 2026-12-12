@@ -19,7 +19,7 @@ jobs:
       - name: 'Setup Node.js 22'
         uses: actions/setup-node@v4
         with:
-          node-version: '22'          # mermaid-cli v12 requires Node 22.13+
+          node-version: '22'
 
       - name: 'Install mermaid-cli and icon packs locally'
         run: |
@@ -31,15 +31,14 @@ jobs:
 
       - name: 'Verify CLI version'
         run: npx mmdc --version
-        # Must print 12.2.0
 
       - name: 'Render README.md to SVG'
         run: |
           mkdir -p diagrams
           npx mmdc -i README.md -o diagrams/README.svg \
-               --iconPacksAndUrls \
-               'logos#https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.14/icons.json' \
-               'mdi#https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.2/icons.json'
+            --iconPacks \
+            @iconify-json/logos \
+            @iconify-json/mdi
 
       - name: 'Commit generated SVG'
         uses: stefanzweifel/git-auto-commit-action@v6

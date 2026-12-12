@@ -174,7 +174,7 @@
     
         AI --> R20["ai-faq-bot"]
         LRN --> R21["Achievements-Github"]
-
+    
         click R1  "https://github.com/JawherKl/node-api-postgres"
         click R2  "https://github.com/JawherKl/graphql-nodejs-ecom"
         click R3  "https://github.com/JawherKl/grpc-order-process"

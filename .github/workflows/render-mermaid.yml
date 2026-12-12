@@ -1,12 +1,13 @@
-name: 'Generate Mermaid Diagrams with Icons'
+name: 'Render Mermaid diagrams with icons'
 
 on:
   push:
     paths:
       - '**/*.md'
+  workflow_dispatch:        # allows manual run from the Actions tab
 
 jobs:
-  render-diagrams:
+  render:
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -18,22 +19,21 @@ jobs:
       - name: 'Setup Node.js'
         uses: actions/setup-node@v4
         with:
-          node-version: '22'   # mermaid-cli v12 requires Node ≥22.13
+          node-version: '22'
 
       - name: 'Install mermaid-cli and icon packs'
         run: |
-          npm install -g @mermaid-js/mermaid-cli@latest
+          npm install -g @mermaid-js/mermaid-cli@11.4.2
           npm install @iconify-json/logos @iconify-json/mdi
 
-      - name: 'Render Mermaid diagrams to SVG'
+      - name: 'Render README.md to SVG'
         run: |
-          # The input file is your README.md; the output goes to the "diagrams" folder.
-          # --iconPacks now finds the locally installed packages by their npm names.
+          mkdir -p diagrams
           mmdc -i README.md -o diagrams/README.svg \
                --iconPacks '@iconify-json/logos' '@iconify-json/mdi'
 
-      - name: 'Commit generated SVGs'
+      - name: 'Commit generated SVG'
         uses: stefanzweifel/git-auto-commit-action@v6
         with:
           file_pattern: 'diagrams/*.svg'
-          commit_message: 'docs: update rendered Mermaid diagrams'
+          commit_message: 'docs: update rendered Mermaid diagram'

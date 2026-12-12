@@ -106,15 +106,15 @@
   ```mermaid
   graph TD
       ROOT(["🧠 JawherKl<br/>Public Repos"]):::root
-      ROOT --> JS@{ icon: "logos:javascript", form: "square", label: "JavaScript", pos: "b", h: 48 }
-      ROOT --> TS@{ icon: "logos:typescript-icon", form: "square", label: "TypeScript", pos: "b", h: 48 }
-      ROOT --> GO@{ icon: "logos:go", form: "square", label: "Go", pos: "b", h: 48 }
-      ROOT --> PHP@{ icon: "logos:php", form: "square", label: "PHP", pos: "b", h: 48 }
-      ROOT --> PY@{ icon: "logos:python", form: "square", label: "Python", pos: "b", h: 48 }
-      ROOT --> JUP@{ icon: "logos:jupyter", form: "square", label: "Jupyter", pos: "b", h: 48 }
-      ROOT --> JAVA@{ icon: "logos:java", form: "square", label: "Java", pos: "b", h: 48 }
-      ROOT --> SH@{ icon: "logos:bash-icon", form: "square", label: "Shell", pos: "b", h: 48 }
-      ROOT --> REF@{ icon: "mdi:book-open-page-variant", form: "square", label: "Reference", pos: "b", h: 44, fill: "#6e7781" }
+      ROOT --> JS["JavaScript"]
+      ROOT --> TS["TypeScript"]
+      ROOT --> GO["Go"]
+      ROOT --> PHP["PHP"]
+      ROOT --> PY["Python"]
+      ROOT --> JUP["Jupyter"]
+      ROOT --> JAVA["Java"]
+      ROOT --> SH["Shell"]
+      ROOT --> REF["Reference"]
 
       click JS href "https://github.com/JawherKl?tab=repositories&type=source&language=javascript" "Browse JavaScript repos"
       click TS href "https://github.com/JawherKl?tab=repositories&type=source&language=typescript" "Browse TypeScript repos"
@@ -137,7 +137,7 @@
 
   ```mermaid
   graph TD
-      L@{ icon: "logos:javascript", form: "square", label: "JavaScript", pos: "b", h: 48 }
+      L["JavaScript"]
       L --> API["🔌 API & Backend"]:::cat
       L --> SD["🏗️ System Design"]:::cat
       L --> WEB["🌐 Web & Frontend"]:::cat
@@ -204,7 +204,7 @@
 
   ```mermaid
   graph TD
-      L@{ icon: "logos:typescript-icon", form: "square", label: "TypeScript", pos: "b", h: 48 }
+      L["TypeScript"]
       L --> BE["⚙️ NestJS Backend"]:::cat
       L --> NG["🅰️ Angular"]:::cat
       L --> LRN["📚 Learning"]:::cat
@@ -244,7 +244,7 @@
 
   ```mermaid
   graph TD
-      L@{ icon: "logos:go", form: "square", label: "Go", pos: "b", h: 48 }
+      L["Go"]
       L --> API["🔌 API & Microservices"]:::cat
       L --> SD["🏗️ System Design"]:::cat
       L --> OPS["☸️ DevOps & K8s"]:::cat
@@ -292,7 +292,7 @@
 
   ```mermaid
   graph TD
-      L@{ icon: "logos:php", form: "square", label: "PHP", pos: "b", h: 48 }
+      L["PHP"]
       L --> API["🔌 API & Backend"]:::cat
       L --> PAT["🧩 Design Patterns"]:::cat
 
@@ -321,7 +321,7 @@
 
   ```mermaid
   graph TD
-      L@{ icon: "logos:python", form: "square", label: "Python", pos: "b", h: 48 }
+      L["Python"]
       L --> AI["🤖 AI / DevOps"]:::cat
       L --> API["🔌 API Utilities"]:::cat
 
@@ -344,7 +344,7 @@
 
   ```mermaid
   graph TD
-      L@{ icon: "logos:jupyter", form: "square", label: "Jupyter", pos: "b", h: 48 }
+      L["Jupyter"]
       L --> LLM["🧠 LLM & RAG"]:::cat
 
       LLM --> R1["llm-foundations"]
@@ -370,7 +370,7 @@
   **Java**
   ```mermaid
   graph TD
-      L@{ icon: "logos:java", form: "square", label: "Java", pos: "b", h: 48 }
+      L["Java"]
       L --> CG["🎮 Coding Games"]:::cat
       CG --> R1["coding-game-solvers"]
 
@@ -382,7 +382,7 @@
   **Shell**
   ```mermaid
   graph TD
-      L@{ icon: "logos:bash-icon", form: "square", label: "Shell", pos: "b", h: 48 }
+      L["Shell"]
       L --> OPS["⚙️ DevOps"]:::cat
       OPS --> R1["devops-guide"]
 
@@ -394,7 +394,7 @@
   **Reference / Architecture**
   ```mermaid
   graph TD
-      L@{ icon: "mdi:book-open-page-variant", form: "square", label: "Reference", pos: "b", h: 44, fill: "#6e7781" }
+      L["Reference"]
       L --> A["🏛️ Architecture"]:::cat
       L --> D["🗄️ Data"]:::cat
       L --> N["🌐 Networking & APIs"]:::cat

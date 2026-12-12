@@ -366,7 +366,7 @@
         L["☕ Java"]:::lang
         L --> CG["🎮 Coding Games"]:::cat
         CG --> R1["coding-game-solvers"]
-
+    
         click R1 "https://github.com/JawherKl/coding-game-solvers"
         classDef lang fill:#b07219,color:#fff,stroke:#000,stroke-width:2px
         classDef cat  fill:#f0d9c1,color:#000,stroke:#b07219

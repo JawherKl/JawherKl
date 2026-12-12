@@ -1,0 +1,30 @@
+name: 'Generate Mermaid Diagrams'
+
+on:
+  push:
+    paths:
+      - '**/*.md' # Runs when any Markdown file, like README.md, changes
+      - '**/*.mmd'
+
+jobs:
+  generate-diagrams:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Necessary to commit the generated SVGs back
+    steps:
+      - name: 'Checkout code'
+        uses: actions/checkout@v4
+
+      - name: 'Generate Mermaid diagrams'
+        uses: uni-3/render-mermaid-svg@v1
+        with:
+          input-files: 'README.md' # The file to process
+          # This is the key part: register the icon packs you use.
+          icon-packages: '@iconify-json/logos @iconify-json/mdi'
+          output-dir: 'diagrams' # Saves SVGs to a 'diagrams' folder
+
+      - name: 'Commit rendered SVG files'
+        uses: stefanzweifel/git-auto-commit-action@v6
+        with:
+          file_pattern: "diagrams/*.svg"
+          commit_message: "docs: Update rendered Mermaid diagrams"

@@ -1,0 +1,56 @@
+name: 'Render Mermaid diagrams with icons'
+
+on:
+  push:
+    paths:
+      - '**/*.md'
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: 'Checkout code'
+        uses: actions/checkout@v4
+
+      - name: 'Setup Node.js 22'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 'Install mermaid-cli and icon packs locally'
+        run: |
+          npm init -y
+          npm install --save-dev --save-exact \
+            @mermaid-js/mermaid-cli@12.2.0 \
+            @iconify-json/logos@1.2.14 \
+            @iconify-json/mdi@1.2.2
+
+      - name: 'Verify CLI version'
+        run: npx mmdc --version
+
+      - name: 'Configure Puppeteer for GitHub Actions'
+        run: |
+          cat > puppeteer-config.json <<'EOF'
+          {
+            "args": ["--no-sandbox", "--disable-setuid-sandbox"]
+          }
+          EOF
+
+      - name: 'Render README.md to SVG'
+        run: |
+          mkdir -p diagrams
+          npx mmdc -i README.md -o diagrams/README.svg \
+            -p puppeteer-config.json \
+            --iconPacks \
+            @iconify-json/logos \
+            @iconify-json/mdi
+
+      - name: 'Commit generated SVG'
+        uses: stefanzweifel/git-auto-commit-action@v6
+        with:
+          file_pattern: 'diagrams/*.svg'
+          commit_message: 'docs: update rendered Mermaid diagram'

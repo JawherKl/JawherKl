@@ -45,6 +45,8 @@ jobs:
           mkdir -p diagrams
           npx mmdc -i README.md -o diagrams/README.svg \
             -p puppeteer-config.json \
+            -t dark \
+            -b "#0d1117" \
             --iconPacks \
             @iconify-json/logos \
             @iconify-json/mdi

@@ -22,6 +22,9 @@
       <td align="center">
         <a href="README_it.md">🇮🇹 Switch to Italian</a>
       </td>
+      <td align="center">
+        <a href="README_es.md">🇪🇸 Switch to Spanish</a>
+      </td>
     </tr>
   </table>
 </div>

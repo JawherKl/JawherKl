@@ -20,6 +20,9 @@
       <td align="center">
         <a href="README_de.md">🇩🇪 Passa al Tedesco</a>
       </td>
+      <td align="center">
+        <a href="README_es.md">🇪🇸 Passa allo Spagnolo</a>
+      </td>
     </tr>
   </table>
 </div>

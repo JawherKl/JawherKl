@@ -19,6 +19,9 @@
     <td align="center">
       <a href="README_it.md">🇮🇹 Zu Italienisch wechseln</a>
     </td>
+    <td align="center">
+      <a href="README_es.md">🇪🇸 Zu Spanisch wechseln</a>
+    </td>
   </tr>
 </table>
 </div>

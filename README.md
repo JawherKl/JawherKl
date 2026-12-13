@@ -132,7 +132,7 @@
   <details>
   <summary>
     <img src="https://api.iconify.design/logos/javascript.svg" width="18" height="18" align="top" alt="JavaScript" />
-    <b>JavaScript</b> — API · System Design · Web · LLM
+    <b>JavaScript:</b> API · System Design · Web · LLM
   </summary>
 
   ```mermaid
@@ -199,7 +199,7 @@
   <details>
   <summary>
     <img src="https://api.iconify.design/logos/typescript-icon.svg" width="18" height="18" align="top" alt="TypeScript" />
-    <b>TypeScript</b> — NestJS · Angular · Learning
+    <b>TypeScript:</b> NestJS · Angular · Learning
   </summary>
 
   ```mermaid
@@ -239,7 +239,7 @@
   <details>
   <summary>
     <img src="https://api.iconify.design/logos/go.svg" width="18" height="18" align="top" alt="Go" />
-    <b>Go</b> — Microservices · System Design · DevOps
+    <b>Go:</b> Microservices · System Design · DevOps
   </summary>
 
   ```mermaid
@@ -287,7 +287,7 @@
   <details>
   <summary>
     <img src="https://api.iconify.design/logos/php.svg" width="18" height="18" align="top" alt="PHP" />
-    <b>PHP</b> — Domain &amp; Mail APIs · Design Patterns
+    <b>PHP:</b> Domain &amp; Mail APIs · Design Patterns
   </summary>
 
   ```mermaid
@@ -316,7 +316,7 @@
   <details>
   <summary>
     <img src="https://api.iconify.design/logos/python.svg" width="18" height="18" align="top" alt="Python" />
-    <b>Python</b> — AI / DevOps · API Utilities
+    <b>Python:</b> AI / DevOps · API Utilities
   </summary>
 
   ```mermaid
@@ -339,7 +339,7 @@
   <details>
   <summary>
     <img src="https://api.iconify.design/logos/jupyter.svg" width="18" height="18" align="top" alt="Jupyter" />
-    <b>Jupyter Notebook</b> — LLM &amp; RAG Study Track
+    <b>Jupyter Notebook:</b> LLM &amp; RAG Study Track
   </summary>
 
   ```mermaid

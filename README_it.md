@@ -330,10 +330,12 @@ Specializzato nello sviluppo di applicazioni scalabili, servizi backend e soluzi
       L --> API["🔌 API Utilities"]:::cat
 
       AI  --> R1["AegisOps"]
-      API --> R2["dmarc-api"]
+      AI  --> R2["ai-engineer-roadmap"]
+      API --> R3["dmarc-api"]
 
       click R1 href "https://github.com/JawherKl/AegisOps"
-      click R2 href "https://github.com/JawherKl/dmarc-api"
+      click R2 href "https://github.com/JawherKl/ai-engineer-roadmap"
+      click R3 href "https://github.com/JawherKl/dmarc-api"
 
       classDef cat fill:#d4e4f7,color:#000,stroke:#3776ab
   ```

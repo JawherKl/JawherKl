@@ -102,7 +102,7 @@
 </details>
 
 <details>
-  <summary><h2>🧭 Repository Map</h2></summary>
+  <summary><h2>🧭 Repositories Map</h2></summary>
 
   > Click a language below to browse it on GitHub, or expand the block to open any individual repo.
 

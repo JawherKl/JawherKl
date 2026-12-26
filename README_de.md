@@ -102,7 +102,7 @@
 </details>
 
 <details>
-  <summary><h2>🧭 Repository-Übersicht</h2></summary>
+  <summary><h2>🧭 Repositories-Übersicht</h2></summary>
 
   > Klicke unten auf eine Sprache, um die entsprechenden Repositories auf GitHub zu durchsuchen, oder erweitere den Block, um ein einzelnes Repository zu öffnen.
 

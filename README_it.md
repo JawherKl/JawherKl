@@ -215,7 +215,7 @@ Specializzato nello sviluppo di applicazioni scalabili, servizi backend e soluzi
 
       BE --> R1["nestjs-stack"]
       BE --> R2["dev-hive"]
-      BE --> R3["netsjs-csv-check"]
+      BE --> R3["nestjs-csv-check"]
 
       NG --> R4["angular-guide"]
       NG --> R5["angular-piechart-customize"]
@@ -227,7 +227,7 @@ Specializzato nello sviluppo di applicazioni scalabili, servizi backend e soluzi
 
       click R1 href "https://github.com/JawherKl/nestjs-stack"
       click R2 href "https://github.com/JawherKl/dev-hive"
-      click R3 href "https://github.com/JawherKl/netsjs-csv-check"
+      click R3 href "https://github.com/JawherKl/nestjs-csv-check"
       click R4 href "https://github.com/JawherKl/angular-guide"
       click R5 href "https://github.com/JawherKl/angular-piechart-customize"
       click R6 href "https://github.com/JawherKl/angular-ng-select-customize"
